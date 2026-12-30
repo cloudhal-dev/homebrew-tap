@@ -2,7 +2,7 @@
 
 For [evapod](https://github.com/cloudhal-dev/evapod), which puts a web server on your own machine on a public host name.
 
-**There is no release of evapod yet, so there is nothing to install here.** From the first release on:
+On a Mac:
 
 ```bash
 brew install cloudhal-dev/tap/evapod
